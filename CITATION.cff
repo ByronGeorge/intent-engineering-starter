@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Intent Engineering Starter: A Layered Identity Stack for AI Agents"
+abstract: >-
+  A worked, copyable example of the layered identity stack for AI agents
+  (SOUL / GRAVITY / INTENT / operational), the practical companion to the
+  Intent Engineering blog series.
+type: software
+authors:
+  - given-names: Byron
+    family-names: Dupuis-George
+version: 0.1.0
+date-released: "2026-06-07"
+license: MIT
+url: "https://byrondgdev.com"
+repository-code: "https://github.com/byrongeorge/intent-engineering-starter"
+keywords:
+  - intent engineering
+  - ai agents
+  - agent identity
+  - llm
+  - prompt engineering

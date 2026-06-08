@@ -1,0 +1,16 @@
+# No secrets, ever — belt and suspenders for a docs repo.
+.env
+*.env
+.env.*
+secrets.*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local-only scratch
+.local/
+*.local.md
